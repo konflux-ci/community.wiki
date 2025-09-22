@@ -16,4 +16,4 @@ Once you're familiar with the program rules and guidelines, the next step is sim
  ## Explore Project Ideas by Year
 
 Click on the links below to view project ideas for specific years:
-
+* [Project Ideas Template](Projects-Template)
