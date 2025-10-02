@@ -32,7 +32,7 @@ Konflux is all about supply chain security, and [reproducible builds](https://re
 
 **Expectations:**
 * Familiarize yourself with the [buildah task](https://github.com/konflux-ci/build-definitions/tree/main/task/buildah-oci-ta) used in the konflux container build pipeline, and what other tasks are used to populate its parameters. Notice how if you build a container from the same commit twice, you get a container image with a different digest each time. Not reproducible!
-* Research methods used by other systems and other communities to improve the degree of their support for reproducible builds.
+* Research methods used by other systems and other communities to improve the degree of their support for reproducible builds. Example: [fixing the timestamp of the build to the timestamp of the commit](https://github.com/konflux-ci/build-definitions/issues/1268).
 * Propose a series of example experiments to demonstrate that different kinds of containerfiles are or are not reproducible.
 * Propose a series of patches or improvements to the konflux build pipeline tasks to increase the number of your example experiments that successfully produce reproducible builds.
 ---
