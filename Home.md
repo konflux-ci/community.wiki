@@ -17,3 +17,4 @@ Once you're familiar with the program rules and guidelines, the next step is sim
 
 Click on the links below to view project ideas for specific years:
 * [Project Ideas Template](Projects-Template)
+* [Google Summer of Code & Outreachy Project Ideas -- 2026](https://github.com/konflux-ci/community/wiki/Google-Summer-of-Code-&-Outreachy-Project-Ideas-%E2%80%90-2026)
