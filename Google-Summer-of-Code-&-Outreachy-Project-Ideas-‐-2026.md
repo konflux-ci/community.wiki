@@ -67,7 +67,7 @@ Container images are normally stored and distributed with gzip compression. zstd
 
 ### Description
 
-The goal of this project is to introduce a new Python package ecosystem prefetch backend to the Hermeto project able to process the `uv` Package manager ecosystem natively.
+The goal of this project is to introduce a new Python package ecosystem prefetch backend to the [Hermeto](https://github.com/hermetoproject/hermeto) project able to process the `uv` Package manager ecosystem natively.
 
 Hermeto currently only supports prefetching packages for Python projects for the Pip ecosystem which revolves around the notion of `requirements` files. While `uv` is backwards compatible with pip (at least as far as the Hermeto project is concerned) and can work with `requirements` files via the its pip module invocation that is NOT the native way. `uv` has its own workflow based on `uv lock` and `uv sync` that will have to be supported natively in this new backend.
 
