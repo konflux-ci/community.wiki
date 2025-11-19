@@ -14,7 +14,7 @@ Below you will find a list of proposed projects. Each idea includes essential in
 
 * [Reproducible Builds](#reproducible-builds)
 * [zstd:chunked compression](#zstd-chunked-compression)
-
+* [prefetch: Adding support for the `uv` Python package manager to the Hermeto project](#prefetch-adding-support-for-the-uv-python-package-manager-to-the-hermeto-project)
 ---
 
 ## Reproducible Builds
@@ -56,5 +56,30 @@ Container images are normally stored and distributed with gzip compression. zstd
 * Modify the build tasks in Konflux ecosystem to support producing images with zstd:chunked compression.
 * Build out integration and e2e test cases that prove that images distributed with zstd:chunked compression can be successfully handled by the konflux release pipelines.
 * Find and fix scenarios in the release pipelines where zstd:chunked compression is problematic.
+
+## prefetch: Adding support for the `uv` Python package manager to the Hermeto project
+* **Assessment level**: intermediate
+* **Programming Languages:** Python
+* **Technologies:** Docker
+* **Project scope**: 12 weeks
+* **Mentors:**
+    * Erik Skultety <eskultet@redhat.com>
+
+### Description
+
+The goal of this project is to introduce a new Python package ecosystem prefetch backend to the Hermeto project able to process the `uv` Package manager ecosystem natively.
+
+Hermeto currently only supports prefetching packages for Python projects for the Pip ecosystem which revolves around the notion of `requirements` files. While `uv` is backwards compatible with pip (at least as far as the Hermeto project is concerned) and can work with `requirements` files via the its pip module invocation that is NOT the native way. `uv` has its own workflow based on `uv lock` and `uv sync` that will have to be supported natively in this new backend.
+
+**Expectations:**
+* research the whole `uv` ecosystem:
+  - how dependencies are recorded in the `uv.lock` lockfile, what format does the file follow
+  - what it takes to update the dependencies in the lockfile
+  - inspecting `uv`'s internals to verify whether there's a potential arbitrary code execution path possible
+* record the problem domain research in form of a thorough design document proposal against the Hermeto project
+* implement support for dependency fetching for the `uv` ecosystem based on the design document
+* integrate the new backend's functionality with Hermeto's SBOM artifact generating machinery to record all fetched dependencies for the `uv` ecosystem
+* address quality aspects of the solution via unit & integration tests
+* document the functionality in form of a user facing docs page
 
 **Return to [Home Page](Home)**
