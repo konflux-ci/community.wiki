@@ -64,6 +64,7 @@ Container images are normally stored and distributed with gzip compression. zstd
 * **Project scope**: 12 weeks
 * **Mentors:**
     * Erik Skultety <eskultet@redhat.com>
+    * Alexey Ovchinnikov <aovchinn@redhat.com>
 
 ### Description
 
