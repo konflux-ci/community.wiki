@@ -15,6 +15,7 @@ Below you will find a list of proposed projects. Each idea includes essential in
 * [Reproducible Builds](#reproducible-builds)
 * [zstd:chunked compression](#zstd-chunked-compression)
 * [prefetch: Adding support for the `uv` Python package manager to the Hermeto project](#prefetch-adding-support-for-the-uv-python-package-manager-to-the-hermeto-project)
+* [prefetch: Adding support for the Debian/Ubuntu package ecosystem [DEB] to the Hermeto project](#prefetch-adding-support-for-the-debianubuntu-package-ecosystem-deb-to-the-hermeto-project)
 ---
 
 ## Reproducible Builds
@@ -66,6 +67,12 @@ Container images are normally stored and distributed with gzip compression. zstd
     * Erik Skultety <eskultet@redhat.com>
     * Alexey Ovchinnikov <aovchinn@redhat.com>
 
+### Project background
+https://github.com/hermetoproject/hermeto is a dependency fetching tool that enables CI platforms (like Konflux CI) to
+* utilize fully offline, network-isolated container builds by pre-fetching all required dependencies and
+* achieve high levels of SLSA compliance by providing a Software Bill of Materials (SBOM) of the fetched artifacts
+It implements backend support for various package ecosystems including pip, npm, Go, Cargo, etc.
+
 ### Description
 
 The goal of this project is to introduce a new Python package ecosystem prefetch backend to the [Hermeto](https://github.com/hermetoproject/hermeto) project able to process the `uv` Package manager ecosystem natively.
@@ -82,5 +89,47 @@ Hermeto currently only supports prefetching packages for Python projects for the
 * integrate the new backend's functionality with Hermeto's SBOM artifact generating machinery to record all fetched dependencies for the `uv` ecosystem
 * address quality aspects of the solution via unit & integration tests
 * document the functionality in form of a user facing docs page
+
+## prefetch: Adding support for the Debian/Ubuntu package ecosystem [DEB] to the Hermeto project
+
+ * **Assessment level:** advanced
+ * **Programming Languages:** Python
+ * **Technologies:** Debian packaging format and tools (dpkg, apt), Docker
+ * **Project scope:** 12 weeks
+ * **Mentors:**
+    - Erik Skultety eskultety@redhat.com
+
+### Project background
+https://github.com/hermetoproject/hermeto is a dependency fetching tool that enables CI platforms (like Konflux CI) to
+* utilize fully offline, network-isolated container builds by pre-fetching all required dependencies and
+* achieve high levels of SLSA compliance by providing a Software Bill of Materials (SBOM) of the fetched artifacts
+It implements backend support for various package ecosystems including pip, npm, Go, Cargo, etc.
+
+### Description
+
+This project aims to extend [Hermeto](https://github.com/hermetoproject/hermeto) with support for the Debian/Ubuntu package ecosystem (.deb packages), enabling offline builds for Debian-based container images. Unlike ecosystems such as NPM or Cargo, the Debian world lacks a standardized lockfile format for pinning exact package versions with checksums. This gap presents both a challenge and an opportunity for original research and tooling development.
+
+There are two major components to successfully completing this project:
+
+1. Ecosystem research & lockfile/manifest schema design: A comprehensive study of the Debian packaging ecosystem, including:
+  - dependency resolution mechanisms
+  - repository metadata formats
+  - existing tooling
+This research will inform the design of a manifest (a "lockfile") schema specification that captures all information needed for reproducible package fetching.
+
+2. Hermeto DEB backend implementation: A new package manager backend for Hermeto that consumes the manifest, downloads '.deb' packages from
+specified mirrors, verifies checksums, generates SBOM (Software Bill of Materials) components, and produces repository metadata for offline `apt` installation.
+
+Additionally to the above, a prototype manifest generator tool will need to be developed to demonstrate end-to-end functionality. This generator will resolve dependencies for a given set of packages and produce a valid manifest file. The https://github.com/konflux-ci/rpm-lockfile-prototype in the Konflux organization dealing with the RPM ecosystem serves as an excellent reference implementation for this particular use case.
+
+**Expectations:**
+  - Research and document the Debian package ecosystem
+  - Evaluate existing DEB manifest approaches (if any) and reproducible builds tooling
+  - Design a DEB manifest schema suitable for Hermeto consumption, drawing parallels to the existing `rpms.lock.yaml` format
+  - Implement a Hermeto backend that fetches '.deb' packages based on the manifest
+  - Implement a post-processing step to generate local repository metadata for offline `apt` usage
+  - Develop a prototype manifest generator tool that resolves dependencies and outputs valid manifest files based on the schema
+  - Provide user documentation following the style of existing Hermeto package manager guides
+  - Create integration tests validating the complete fetch → inject → offline-install workflow
 
 **Return to [Home Page](Home)**
