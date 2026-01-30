@@ -23,7 +23,7 @@ Below you will find a list of proposed projects. Each idea includes essential in
 * **Programming Languages:** Go, Bash
 * **Technologies:** Docker, Tekton, Buildah
 * **Mentors:**
-    * Ralph Bean <rbean@redhat.com>
+    * Ralph Bean <ralph.bean@gmail.com>
 
 ### Description
 
@@ -43,7 +43,7 @@ Konflux is all about supply chain security, and [reproducible builds](https://re
 * **Programming Languages:** Go, Bash
 * **Technologies:** Docker, Tekton, Buildah
 * **Mentors:**
-    * Ralph Bean <rbean@redhat.com>
+    * Ralph Bean <ralph.bean@gmail.com>
 
 ### Description
 
@@ -64,7 +64,7 @@ Container images are normally stored and distributed with gzip compression. zstd
 * **Technologies:** Docker
 * **Project scope**: 12 weeks
 * **Mentors:**
-    * Erik Skultety <eskultet@redhat.com>
+    * Erik Skultety <skultety.erik@gmail.com>
     * Alexey Ovchinnikov <aovchinn@redhat.com>
 
 ### Project background
@@ -97,7 +97,7 @@ Hermeto currently only supports prefetching packages for Python projects for the
  * **Technologies:** Debian packaging format and tools (dpkg, apt), Docker
  * **Project scope:** 12 weeks
  * **Mentors:**
-    - Erik Skultety eskultety@redhat.com
+    - Erik Skultety <skultety.erik@gmail.com>
 
 ### Project background
 https://github.com/hermetoproject/hermeto is a dependency fetching tool that enables CI platforms (like Konflux CI) to
