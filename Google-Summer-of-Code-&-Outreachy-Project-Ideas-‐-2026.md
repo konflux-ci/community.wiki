@@ -65,7 +65,7 @@ Container images are normally stored and distributed with gzip compression. zstd
 * **Project scope**: 12 weeks
 * **Mentors:**
     * Erik Skultety <skultety.erik@gmail.com>
-    * Alexey Ovchinnikov <aovchinn@redhat.com>
+    * Alexey Ovchinnikov <alexaovchinn@gmail.com>
 
 ### Project background
 https://github.com/hermetoproject/hermeto is a dependency fetching tool that enables CI platforms (like Konflux CI) to
