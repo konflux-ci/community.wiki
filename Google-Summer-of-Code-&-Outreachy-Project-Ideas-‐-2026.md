@@ -28,7 +28,11 @@ Pick a project idea that genuinely interests you and invest time in understandin
 
 If you're applying to multiple organizations (which is fine!), make sure each proposal is tailored to the specific project. Mentors can immediately tell when a proposal is a generic template submitted across many orgs. Take the time to engage with *this* community and *this* codebase specifically.
 
-### 5. It's about the experience, not just the stipend
+### 5. The power of draft proposals
+
+Before officially submitting your proposal, discuss it with the project mentor first. Share your draft, ask for feedback, and iterate on it together. This helps you put together a much stronger proposal and shows us that you're serious about the project. Submitting a proposal without any prior interaction with the mentoring team is a missed opportunity and will most likely get rejected.
+
+### 6. It's about the experience, not just the stipend
 
 We understand that the GSoC stipend is appealing and let us be clear - there's nothing wrong with that. But we'd encourage you to think about what you're really getting out of this. The chance to work on a real open-source project, with experienced mentors, on problems that matter to actual users. That's an experience that will shape your skills and career in ways that far outlast any one-time payment.
 
