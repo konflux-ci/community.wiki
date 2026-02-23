@@ -2,12 +2,12 @@
 
 Below you will find a list of proposed projects. Each idea includes essential information to help you understand the scope, required skills, and who to contact for more details.
 
-## Important Notes for Applicants
+# Important Notes for Applicants
 
 * **Project Scope:** Some projects might be adaptable in scope to fit _GSoC_'s 175-hour or 350-hour options, or _Outreachy_'s 40-hour/week commitment. Discuss this with your mentor.
 * **Skill Requirements:** While specific programming languages and technologies are listed, enthusiasm and a willingness to learn are often just as important. Don't be discouraged if you don't know every single technology listed.
 * **Community Engagement:** We highly recommend engaging with our community before applying. This could involve contributing to our repositories, participating in discussions, or attending our meetings (if any).
-
+* **Finding initial work:** A great way to get started during the community engagement phase is to browse the project's repository for issues labeled as good first issues (or similar tags) - these are specifically picked as approachable entry points for new contributors. If you can't find any, or if none of them feel like the right fit, don't hesitate to reach out to the project idea mentor on our community channels. They'll be happy to help you find something suitable to work on.
 ---
 
 ## Project ideas table
