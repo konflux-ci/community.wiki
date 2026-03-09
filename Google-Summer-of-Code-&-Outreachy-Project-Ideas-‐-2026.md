@@ -92,7 +92,7 @@ Container images are normally stored and distributed with gzip compression. zstd
 * **Assessment level**: intermediate
 * **Programming Languages:** Python
 * **Technologies:** Docker
-* **Project scope**: 12 weeks
+* **Project scope**: medium (10-12 weeks)
 * **Mentors:**
     * Erik Skultety <skultety.erik@gmail.com>
     * Alexey Ovchinnikov <alexaovchinn@gmail.com>
@@ -119,13 +119,14 @@ Hermeto currently only supports prefetching packages for Python projects for the
 * integrate the new backend's functionality with Hermeto's SBOM artifact generating machinery to record all fetched dependencies for the `uv` ecosystem
 * address quality aspects of the solution via unit & integration tests
 * document the functionality in form of a user facing docs page
+* **NOTE: Further stretch goals TBD**
 
 ## prefetch: Adding support for the Debian/Ubuntu package ecosystem [DEB] to the Hermeto project
 
  * **Assessment level:** advanced
  * **Programming Languages:** Python
  * **Technologies:** Debian packaging format and tools (dpkg, apt), Docker
- * **Project scope:** 12 weeks
+ * **Project scope:** large (16-18 weeks)
  * **Mentors:**
     - Erik Skultety <skultety.erik@gmail.com>
 
