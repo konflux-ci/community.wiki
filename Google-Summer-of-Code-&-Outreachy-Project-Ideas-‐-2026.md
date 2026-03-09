@@ -161,6 +161,6 @@ Additionally to the above, a prototype manifest generator tool will need to be d
   - Develop a prototype manifest generator tool that resolves dependencies and outputs valid manifest files based on the schema
   - Provide user documentation following the style of existing Hermeto package manager guides
   - Create integration tests validating the complete fetch → inject → offline-install workflow
-**- NOTE: Completing this project does NOT require a successful integration with Konflux, the work happens only on Hermeto's side**
+  - **NOTE: Completing this project does NOT require a successful integration with Konflux, the work happens only on Hermeto's side**
 
 **Return to [Home Page](Home)**
